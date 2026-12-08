@@ -1,0 +1,13 @@
+expiry_year,channel,had_paid_claim,eligible_terms,retention_pct
+2024,agent,False,3522,86.6
+2024,agent,True,605,78.0
+2024,comparison_site,False,2895,66.6
+2024,comparison_site,True,629,58.7
+2024,direct_app,False,5263,80.2
+2024,direct_app,True,865,70.1
+2025,agent,False,6411,79.6
+2025,agent,True,995,73.8
+2025,comparison_site,False,4626,63.1
+2025,comparison_site,True,951,54.6
+2025,direct_app,False,9216,73.5
+2025,direct_app,True,1493,65.7

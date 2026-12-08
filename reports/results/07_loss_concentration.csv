@@ -1,0 +1,5 @@
+claim_band,claims,smallest_claim_in_band,share_of_losses_pct,bodily_injury_pct
+top 1% of claims,87,72040.0,16.3,90.8
+top 5% of claims,434,24254.0,36.2,75.1
+top 10% of claims,867,15049.0,47.9,58.7
+top 20% of claims,1733,9394.0,62.7,40.9

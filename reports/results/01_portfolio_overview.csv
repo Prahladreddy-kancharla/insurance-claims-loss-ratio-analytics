@@ -1,0 +1,4 @@
+year,policies_written,written_premium_m,earned_premium_m,earned_car_years,claims,incurred_m,loss_ratio_pct,frequency_per_100,severity,avg_earned_premium
+2023,14541,27.56,13.47,7128.0,1327,9.64,71.6,18.62,8186.0,1890.0
+2024,25163,46.93,36.28,19349.0,3500,25.19,69.4,18.09,8134.0,1875.0
+2025,27967,56.53,53.21,27242.0,4925,33.49,63.0,18.08,7632.0,1953.0

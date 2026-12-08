@@ -1,0 +1,6 @@
+coverage_type,claims,frequency_per_100,mean_severity,median_severity,p95_severity,closed_without_payment_pct,share_of_losses_pct,share_of_claims_pct
+bodily_injury,1207,2.25,26322.0,14134.0,89966.0,12.1,40.9,12.4
+collision,3566,6.64,6418.0,4853.0,16038.0,11.0,29.8,36.6
+property_damage,2591,4.82,4755.0,3416.0,12373.0,11.4,16.0,26.6
+comprehensive,1945,3.62,2678.0,1905.0,7222.0,10.2,6.8,19.9
+pip,443,0.82,11459.0,7046.0,37442.0,12.4,6.5,4.5
